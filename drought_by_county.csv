@@ -1,0 +1,14 @@
+county,fips,week_start,week_end,pct_area_no_drought_or_dryness,pct_area_D0_or_worse,pct_area_D1_or_worse,pct_area_D2_or_worse,pct_area_D3_or_worse,pct_area_D4,source_link,date_retrieved
+Carson,48065,2026-12-15,2026-12-21,0.0,100.0,28.77,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Denton,48121,2026-12-15,2026-12-21,0.0,100.0,62.68,3.19,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+El Paso,48141,2026-12-15,2026-12-21,100.0,0.0,0.0,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Ellis,48139,2026-12-15,2026-12-21,0.0,100.0,100.0,42.4,6.76,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Hill,48217,2026-12-15,2026-12-21,0.0,100.0,36.06,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Milam,48331,2026-12-15,2026-12-21,0.0,100.0,100.0,14.02,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Tarrant,48439,2026-12-15,2026-12-21,0.0,100.0,98.21,26.76,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Dallas,48113,2026-12-15,2026-12-21,0.0,100.0,100.0,98.3,2.87,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Travis,48453,2026-12-15,2026-12-21,0.0,100.0,55.39,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Dickens,48125,2026-12-15,2026-12-21,0.0,100.0,99.78,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Taylor,48441,2026-12-15,2026-12-21,0.0,100.0,22.73,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Childress,48075,2026-12-15,2026-12-21,0.0,100.0,38.27,0.89,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
+Lubbock,48303,2026-12-15,2026-12-21,42.43,57.57,16.82,0.0,0.0,0,https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx,2026-12-22
